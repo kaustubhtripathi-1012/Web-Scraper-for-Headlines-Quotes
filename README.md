@@ -1,4 +1,4 @@
-# Web Scraper for Quotes (Project 4)
+# Web Scraper for Quotes
 
 A polite Python web scraper built with `requests` and `beautifulsoup4` that collects quotes, authors, and tags across all pages of **Quotes to Scrape**, saves them to structured JSON (`quotes.json`) and readable text (`quotes.txt`), and prints a summary of the results.
 
