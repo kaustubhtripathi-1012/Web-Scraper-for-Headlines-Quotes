@@ -31,8 +31,13 @@ This scraper follows responsible scraping practices:
    ```powershell
    pip install -r requirements.txt
    ```
+3. Or set up and run in one command:
 
-3. Run the scraper:
+   ```powershell
+   python -m venv .venv; .\.venv\Scripts\pip.exe install -r requirements.txt; .\.venv\Scripts\python.exe scraper.py
+   ```
+
+4. Run the scraper:
 
    ```powershell
    python scraper.py
